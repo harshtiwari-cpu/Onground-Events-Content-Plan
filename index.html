@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fellow Content Plan: On-Ground Events</title>
+<meta name="claude:search" content="A bold purple, orange and black content playbook for campus fellows covering on-ground events, split into pre, during and post. Includes live posting rules, a tap-to-tick must-capture shot checklist and a link to a reference event content takeover on Instagram. Looks like a poster-style Under25 slide deck with sticker shapes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#5a2d9c; --bg2:#6a3cae; --panel:#fff; --ink:#111; --muted:#444;
+  --frame:#101614; --orange:#ff5a00; --chip:#000; --chipink:#fff;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#2b1552; --bg2:#37196a; --panel:#1b1230; --ink:#f5f0ff; --muted:#c4b8dc;
+    --frame:#000; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#2b1552; --bg2:#37196a; --panel:#1b1230; --ink:#f5f0ff; --muted:#c4b8dc;
+  --frame:#000; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45;
+  background:var(--bg) radial-gradient(120% 60% at 90% 0%,var(--bg2) 0,transparent 60%),radial-gradient(90% 50% at 0% 70%,var(--bg2) 0,transparent 60%);background-attachment:fixed}
+.wrap{max-width:920px;margin:0 auto;padding:22px 14px 60px}
+.disp{font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.01em}
+.badge{position:absolute;top:16px;right:16px;width:58px;height:58px}
+.hero{position:relative;background:var(--frame);border-radius:28px;padding:10px;margin-bottom:22px}
+.hero .in{background:var(--orange);border-radius:20px;padding:28px 22px 56px;overflow:hidden;position:relative}
+.hero h1{margin:0;font-size:clamp(46px,13vw,104px);line-height:.92;color:#fff;text-shadow:5px 5px 0 #000,9px 9px 0 #000,13px 13px 0 #000}
+.hero p{margin:22px 0 0;max-width:30ch;font-weight:800;font-size:18px;color:#fff;background:#000;display:inline-block;padding:8px 12px;border-radius:8px}
+.stickers{position:absolute;right:6px;bottom:4px;width:150px;height:140px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
+.nav a{background:var(--chip);color:var(--chipink);text-decoration:none;font-weight:800;text-transform:uppercase;font-size:14px;padding:8px 14px;border-radius:8px;border:2px solid rgba(255,255,255,.25)}
+.nav a:hover{background:var(--orange)}
+.ref{display:block;text-decoration:none;background:var(--frame);border-radius:22px;padding:10px;margin-bottom:26px;color:var(--chipink)}
+.ref .in{background:var(--panel);color:var(--ink);border-radius:14px;padding:16px 18px}
+.chip{display:inline-block;background:var(--chip);color:var(--chipink);font-weight:800;text-transform:uppercase;padding:9px 14px;border-radius:8px;font-size:15px;line-height:1.15;border:2px solid rgba(255,255,255,.18)}
+.ref p{margin:10px 0 6px;color:var(--muted);font-weight:500}
+.ref u{font-weight:800;color:var(--orange);text-decoration-thickness:3px}
+.frame{display:flex;gap:10px;background:var(--frame);border-radius:28px;padding:10px;margin-bottom:26px;position:relative}
+.orange{flex:0 0 31%;background:var(--orange);border-radius:18px;padding:18px 16px;color:#fff}
+.orange h2{margin:0;font-size:clamp(54px,12vw,92px);line-height:.88}
+.orange small{display:block;margin-top:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.panel{flex:1;background:var(--panel);border-radius:18px;padding:18px;min-width:0}
+.item{margin-bottom:16px}
+.item p{margin:7px 0 0;color:var(--muted);font-weight:500}
+.tag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;padding:2px 8px;border-radius:6px;margin-left:6px;vertical-align:middle}
+.sub{font-weight:800;text-transform:uppercase;font-size:14px;letter-spacing:.06em;margin:20px 0 10px;color:var(--orange)}
+.rules{margin:0;padding-left:20px;font-weight:500}
+.rules li{margin:6px 0}
+.checks{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.checks li{cursor:pointer;user-select:none}
+.checks li .chip{display:flex;gap:9px;align-items:center}
+.checks .box{flex:none;width:18px;height:18px;border:2.5px solid #fff;border-radius:5px;display:grid;place-items:center;font-size:12px}
+.checks li.done .chip{background:var(--orange);text-decoration:line-through}
+.checks li.done .box::after{content:"✓"}
+.hint{font-weight:500;text-transform:none;letter-spacing:0;color:var(--muted)}
+.nonneg .panel ul{list-style:none;padding:0;margin:0}
+.nonneg .panel li{margin:0 0 12px}
+.voice{margin-top:6px;font-weight:700;font-size:17px}
+.nonneg .stickers{right:12px;bottom:-14px;width:120px;height:112px}
+footer{text-align:center;margin-top:30px;font-weight:800;text-transform:uppercase;color:#fff;letter-spacing:.04em}
+@media (max-width:620px){
+  .frame{flex-direction:column}
+  .orange{flex:none;padding:14px 16px}
+  .orange h2{font-size:64px}
+  .hero .in{padding-bottom:70px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="stk" viewBox="0 0 140 130">
+    <g fill="#ff5a00" stroke="#111" stroke-width="5" stroke-linejoin="round">
+      <polygon points="6,34 66,56 22,98"/>
+      <rect x="78" y="8" width="48" height="48" rx="5" transform="rotate(8 102 32)"/>
+      <circle cx="62" cy="96" r="27"/>
+    </g>
+    <g fill="#111"><circle cx="30" cy="66" r="2.6"/><circle cx="43" cy="70" r="2.6"/><circle cx="94" cy="28" r="2.6"/><circle cx="110" cy="31" r="2.6"/><circle cx="53" cy="90" r="2.8"/><circle cx="70" cy="90" r="2.8"/></g>
+    <g fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"><path d="M29 77q7 6 13-1"/><circle cx="102" cy="43" r="4"/><ellipse cx="62" cy="103" rx="5" ry="7"/></g>
+  </symbol>
+  <symbol id="u25" viewBox="0 0 60 60">
+    <polygon points="30,3 56,22 46,55 14,55 4,22" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+    <text x="30" y="28" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="12" fill="#5a2d9c">UNDER</text>
+    <text x="30" y="46" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="20" fill="#5a2d9c">25</text>
+  </symbol>
+</svg>
+
+<div class="wrap">
+
+<header class="hero">
+  <svg class="badge" aria-hidden="true"><use href="#u25"/></svg>
+  <div class="in">
+    <h1 class="disp">On-ground<br>event<br>content</h1>
+    <p>You’re all set for the event. Now give your online community the FOMO.</p>
+    <svg class="stickers" aria-hidden="true"><use href="#stk"/></svg>
+  </div>
+</header>
+
+<nav class="nav"><a href="#pre">Pre</a><a href="#during">During</a><a href="#post">Post</a><a href="#nonneg">Must do</a></nav>
+
+<a class="ref" href="https://www.instagram.com/stories/highlights/18121398514744383/" target="_blank" rel="noopener">
+  <div class="in">
+    <span class="chip">Reference: event content takeover</span>
+    <p>This is a reference event content takeover. Borrow inspo from how it’s covered: pacing, angles, Story flow.</p>
+    <u>Open the Instagram highlight →</u>
+  </div>
+</a>
+
+<section class="frame" id="pre">
+  <div class="orange"><h2 class="disp">Pre</h2><small>T-1 day</small></div>
+  <div class="panel">
+    <div class="item"><span class="chip">1. T-1 day vlog</span><span class="tag">30 sec</span>
+      <p>Behind the scenes: setup chaos, banners going up, team energy, the “tomo we go live” moment. Talk to camera, keep it fast, keep it real.</p></div>
+    <div class="item"><span class="chip">2. “What could go wrong” reel</span><span class="tag">4 voxpops</span>
+      <p>Ask 4 people (team, volunteers, vendors) what could go wrong tomorrow. Funny answers win. Quick cuts, subtitles on.</p></div>
+    <div class="item"><span class="chip">3. Photodump</span><span class="tag">6–10 shots</span>
+      <p>Prep, setup, team, venue details. Casual caption, tag the crew.</p></div>
+    <div class="sub">Gear check</div>
+    <ul class="rules"><li>Phone charged + storage cleared</li><li>Power bank packed</li><li>Tripod or gimbal if you have one</li></ul>
+  </div>
+</section>
+
+<section class="frame" id="during">
+  <div class="orange"><h2 class="disp">During</h2><small>Event day</small></div>
+  <div class="panel">
+    <div class="item"><span class="chip">1. Before / after of the venue</span><span class="tag">Story</span>
+      <p>Empty venue → packed venue. Same angle, two clips. Shoot the “before” early, don’t miss it.</p></div>
+    <div class="item"><span class="chip">2. Branded moments</span><span class="tag">Story</span>
+      <p>Standees, backdrops, merch, stalls, partner presence. Make it feel like the vibe, not an ad.</p></div>
+    <div class="item"><span class="chip">3. Segment front shots</span>
+      <p>Cover every segment from the front: stage, host, action, crowd reacting. At least one clean clip per segment.</p></div>
+
+    <div class="sub">Live posting rules</div>
+    <ul class="rules">
+      <li>1 Story every 30–45 mins, <b>minimum 5 total</b></li>
+      <li>Use polls, quizzes, “guess the…” stickers</li>
+      <li>Reshare attendee tags in real time</li>
+      <li>Vertical only, 1080p, 3+ seconds per clip. Grab ambient audio too</li>
+      <li>Don’t film standing still for 2 mins. Move, angle, vary</li>
+    </ul>
+
+    <div class="sub">Must-capture checklist <span class="hint">(tap to tick)</span></div>
+    <ul class="checks">
+      <li><span class="chip"><span class="box"></span>Entry / check-in rush</span></li>
+      <li><span class="chip"><span class="box"></span>Wide crowd shot (vertical, high point)</span></li>
+      <li><span class="chip"><span class="box"></span>Branded moments</span></li>
+      <li><span class="chip"><span class="box"></span>Activity close-ups</span></li>
+      <li><span class="chip"><span class="box"></span>Winners / prize moments</span></li>
+      <li><span class="chip"><span class="box"></span>Crowd energy peak</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="frame" id="post">
+  <div class="orange"><h2 class="disp">Post</h2><small>Same night + next day</small></div>
+  <div class="panel">
+    <div class="item"><span class="chip">1. Photodump</span>
+      <p>Best moments, crowd, candids, branded shots. Casual caption, tag everyone.</p></div>
+    <div class="item"><span class="chip">2. Aftermovie</span>
+      <p>Hook with the best moment first → energy montage → segment highlights → CTA. Trending or high-energy audio.</p></div>
+    <div class="item"><span class="chip">3. Thank you story</span>
+      <p>“Thank you [campus]!” with attendee tags and a clip from the day.</p></div>
+    <div class="item"><span class="chip">4. Audience testimonials</span><span class="tag">3–5</span>
+      <p>Short, subtitled soundbites. Ask: “What was your favourite moment?” or “One word for today?”</p></div>
+  </div>
+</section>
+
+<section class="frame nonneg" id="nonneg">
+  <div class="orange"><h2 class="disp">Must do</h2><small>No exceptions</small></div>
+  <div class="panel">
+    <ul>
+      <li><span class="chip">Tag @under25official + @under25atcampus on everything</span></li>
+      <li><span class="chip">Raw footage in the shared drive same day</span></li>
+    </ul>
+    <p class="voice">Caption voice: casual, funny, zero corporate energy. Not “we are delighted to announce.” More “bro the energy was unreal 😭🔥”</p>
+  </div>
+  <svg class="stickers" aria-hidden="true"><use href="#stk"/></svg>
+</section>
+
+<footer>Now go make it the best day on campus</footer>
+</div>
+
+<script>
+document.querySelectorAll('.checks li').forEach(function(li){
+  li.addEventListener('click', function(){ li.classList.toggle('done'); });
+});
+</script>
+</body>
+</html>
